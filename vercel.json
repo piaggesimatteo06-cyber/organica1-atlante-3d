@@ -1,7 +1,0 @@
-{
-  "functions": {
-    "api/organica-ai.js": {
-      "maxDuration": 30
-    }
-  }
-}
